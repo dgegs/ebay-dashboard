@@ -1,0 +1,15 @@
+{
+  "name": "ebay-dashboard-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "dotevn": "^0.0.1-security",
+    "express": "^4.22.1",
+    "sqlite3": "^5.1.7"
+  }
+}
